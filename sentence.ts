@@ -1,2 +1,2 @@
 export const SENTENCE: string =
-  "Your name was on slide 4 of my idea at the all-hands, and I clapped, because the mortgage is due and my backbone is on backorder.";
+  "You overwrote final_v7_REAL_final.docx and renamed it final_v7_REAL_final_USE_THIS(2).docx, so my next upload is two_weeks_notice_FINAL.docx and I've never felt more at peace.";
